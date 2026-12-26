@@ -1,4 +1,4 @@
-import Sign from "./components/Sign"
+import LandingPage from "./components/LandingPage"
 import {Routes,Route} from 'react-router-dom'
 import JobSeekerSign from "./page/JobSeekerSign"
 import RecruiterSignin from "./page/RecruiterSignin"
@@ -19,7 +19,7 @@ const App = () => {
   return (
     <div className ='parent'>
        <Routes>
-        <Route path="/" element = {<Sign/>}/>
+        <Route path="/" element = {<LandingPage/>}/>
         <Route path = "/recruiter" element = {<RecruiterSignin />}/>
         <Route path = "/jobseeker" element = {<JobSeekerSign />}></Route>
         

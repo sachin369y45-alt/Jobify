@@ -2,7 +2,7 @@
 
 .parent{
   background-color: white;
-  height: 100vh;
+  min-height: 100vh;
 }
 .div2{
     position: absolute;
@@ -27,4 +27,14 @@
   height: 100vh;
   background-color: rgb(214, 212, 212);
   overflow:hidden
+}
+html.landing-scrollbar-hidden{
+  scrollbar-width: none;
+}
+html.landing-scrollbar-hidden body{
+  scrollbar-width: none;
+}
+html.landing-scrollbar-hidden::-webkit-scrollbar,
+html.landing-scrollbar-hidden body::-webkit-scrollbar{
+  display: none;
 }
